@@ -2,15 +2,15 @@ package Actividad_7RG;
 
 public class MAIN {
 
-    public static void MAIN(String[] args) {
+    public static void main(String[] args) {
 
-        MANGA MANGA1 = new MANGA("Naruto", "Kishimoto", 10, 0, 1, "Kishimoto");
+        MANGA MANGA1 = new MANGA("Blue Lock", "Muneyuki Kaneshiro", 12, 0, 18, "Yusuke Nomura");
 
-        MANGA MANGA2 = new MANGA("One Piece", "Oda", 8, 0, 105, "Oda");
+        MANGA MANGA2 = new MANGA("Jujutsu Kaisen", "Gege Akutami", 7, 0, 25, "Gege Akutami");
 
-        AUDIOLIBRO AUDIO1 = new AUDIOLIBRO("El Hobbit", "Tolkien", 5, 0, 680, "Carlos Perez");
+        AUDIOLIBRO AUDIO1 = new AUDIOLIBRO("El Principito", "Antoine de Saint-Exupéry", 6, 0, 115, "Diego Ramos");
 
-        AUDIOLIBRO AUDIO2 = new AUDIOLIBRO("1984", "George Orwell", 3, 0, 520, "Juan Gomez");
+        AUDIOLIBRO AUDIO2 = new AUDIOLIBRO("Don Quijote de la Mancha", "Miguel de Cervantes", 4, 0, 920, "Laura Martinez");
 
         MANGA1.prestamo();
         MANGA1.prestamo();
@@ -24,7 +24,7 @@ public class MAIN {
 
         AUDIO2.devolucion();
 
-        AUDIO1.SETNARRADOR("Maria Fernandez");
+        AUDIO1.SETNARRADOR("Sofia Lopez");
 
         System.out.println(MANGA1);
         System.out.println();

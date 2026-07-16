@@ -41,11 +41,11 @@ public final class AUDIOLIBRO extends LIBRO {
         this.NARRADOR = NARRADOR;
     }
 
-    @Override
+    
     public String toString() {
-        return "\n=== AUDIOLIBRO ===\n" +
+        return "AUDIOLIBRO" +
                super.toString() +
-               "\nDuración: " + DURACION + " min" +
-               "\nNarrador: " + NARRADOR;
+               "\nduracion: " + DURACION + " min" +
+               "\nnarrador: " + NARRADOR;
     }
 }

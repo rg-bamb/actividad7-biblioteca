@@ -72,11 +72,11 @@ public class LIBRO {
         return false;
     }
 
-    @Override
+    
     public String toString() {
-        return "Título: " + TITULO +
-               "\nAutor: " + AUTOR +
-               "\nEjemplares: " + EJEMPLARES +
-               "\nPrestados: " + PRESTADOS;
+        return "TITULO: " + TITULO +
+               "AUTOR: " + AUTOR +
+               "EJEMPLARES: " + EJEMPLARES +
+               "PRESTADOS: " + PRESTADOS;
     }
 }

@@ -42,7 +42,7 @@ public class MANGA extends LIBRO /*, materialdigital */ {
         this.ILUSTRADOR = ILUSTRADOR;
     }
 
-    @Override
+    
     public String toString() {
         return "\n=== MANGA ===\n" +
                super.toString() +
